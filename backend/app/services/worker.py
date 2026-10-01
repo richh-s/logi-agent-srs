@@ -4,6 +4,8 @@ import httpx
 from app.core.config import settings
 from app.models.domain import AgentInputContext
 
+import utils.transport
+import utils.session
 OPENWEATHER_URL = "https://api.openweathermap.org/data/2.5/weather"
 
 async def get_weather_data(city: str, state: str) -> str:
