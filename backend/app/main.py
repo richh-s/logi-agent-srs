@@ -1,7 +1,9 @@
+import utils.session
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.api import shipments, orchestrator, logs, alerts
 
+import utils.transport
 app = FastAPI(title="Logistics Agent API")
 
 app.add_middleware(
